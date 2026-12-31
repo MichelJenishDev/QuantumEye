@@ -1,0 +1,13 @@
+# Core API & Persistence
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.30.0,<1.0.0
+pydantic>=2.8.0,<3.0.0
+pydantic-settings>=2.4.0,<3.0.0
+sqlalchemy>=2.0.32,<3.0.0
+
+# Scientific & Quantum Computing Stack (installed for upcoming phases)
+numpy>=1.26.0,<3.0.0
+scipy>=1.13.0,<2.0.0
+pandas>=2.2.0,<3.0.0
+matplotlib>=3.9.0,<4.0.0
+qiskit>=1.1.0,<3.0.0
